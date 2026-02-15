@@ -1,0 +1,156 @@
+body {
+    background-image: url(images/bg-intro-desktop.png);
+    background-color: #FF7978;
+    margin: 0px;
+    padding: 0px;
+}
+
+#principal {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 0px auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    gap: 210px;
+}
+
+#textoIzq {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    font-family: Helvetica;
+    height: 132px;
+    width: 312px;
+}
+
+#textoIzq h1 {
+    color: white;
+    width: 500px;
+    font-size: 45px;
+    text-align: left;
+}
+
+#textoIzq p {
+    position: relative;
+    bottom: 25px;
+    color: white;
+    font-size: 17px;
+    width: 480px;
+    text-align: left
+}
+
+#cuadroDer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#head {
+    background-color: #5D54A3;
+    color: white;
+    padding-bottom: 5px;
+    border-radius: 10px;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.6);
+}
+
+#head {
+    margin-bottom: 5px;
+    font-family: Helvetica;
+}
+
+#free {
+    font-weight: bold;
+}
+
+#formulario {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    height: 450px;
+    width: 480px;
+    border-radius: 10px;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.6);
+}
+
+#formulario p {
+    margin: 0px auto;
+    margin-top: 18px;
+    font-family: Helvetica;
+    font-size: 11px;
+    color: #DFDEE6;
+}
+
+#terminos {
+    color: #e46f6f;
+    font-weight: bold;
+}
+
+
+#form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2.5rem;
+    gap: 20px;
+}
+
+#form input {
+    border: 1px solid gray;
+    padding-left: 22px;
+    font-family: Helvetica;
+    font-weight: bold;
+    margin-bottom: -2px;
+    height: 48px;
+    width: 389px;
+    border-radius: 5px;
+    text-align: start;
+}
+
+
+#form button {
+    height: 45px;
+    width: 416px;
+    color: white;
+    background: #37CC8A;
+    border: 2px solid #31B47E;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: Helvetica;
+    font-weight: bold;
+}
+
+@media (max-width: 1470px) {
+    #principal {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 50px;
+    }
+
+    #textoIzq {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #textoIzq h1 {
+        text-align: center;
+    }
+
+    #textoIzq p {
+        text-align: center;
+    }
+
+    #formulario {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0px auto;
+    }
+}
